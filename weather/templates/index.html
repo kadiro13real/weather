@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <style>
+        .title
+        {
+            text-align: center;
+            background-color: grey;
+            color: white;
+            margin: 0%;
+        }
+
+        .all
+        {
+            margin: 0%;
+        }
+        .current
+        {
+            font-size: 34pt;
+            margin-top: 0%;
+            text-align: center;
+        }
+        .subheading
+        {
+            margin-bottom: 0%;
+            text-align: center;
+        }
+        .category
+        {
+            border: 3px solid black;
+            margin: 5px;
+        }
+        .cat_heading
+        {
+            text-align: center;
+            margin-top: 0%;
+        }
+    </style>
+</head>
+<body class="all">
+  <h1 class="title">Weather</h1>
+  <div class="category">
+    <h2 class="cat_heading">current</h2>
+    <p class="subheading">Temperature:</p>
+    <p class="current">{{temperature}} °C</p>
+    <p class="subheading">Humidity:</p> 
+    <p class="current">{{humidity}} %</p>
+    <p class="subheading">Wind Speed:</p> 
+    <p class="current">{{wind_speed}} km/h</p>
+
+
+  </div>
+  
+</body>
+</html>
